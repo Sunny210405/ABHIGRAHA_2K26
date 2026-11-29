@@ -2,15 +2,8 @@
  * Live Countdown Timer for Abhigraha 2K26 Opening Ceremony
  */
 (function() {
-  // Festival inauguration date: November 20, 2026 10:00:00 AM IST
-  // Adjusts dynamically if date is past to always display an active countdown
-  let targetDate = new Date('2026-11-20T10:00:00+05:30').getTime();
-  const now = new Date().getTime();
-  
-  if (targetDate - now <= 0) {
-    // If the target is passed, set to 57 days from current date
-    targetDate = now + 57 * 24 * 60 * 60 * 1000;
-  }
+  // Festival inauguration date: Rescheduled to January 15, 2027 10:00:00 AM IST
+  const targetDate = new Date('2027-01-15T10:00:00+05:30').getTime();
 
   const daysEl = document.getElementById('cd-days');
   const hoursEl = document.getElementById('cd-hours');
