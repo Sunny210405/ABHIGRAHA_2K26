@@ -1,3 +1,15 @@
+.git
+.git/**
+.github
+.github/**
+.gitignore
+.assetsignore
 worker.js
 wrangler.toml
-functions/
+functions
+functions/**
+scratch
+scratch/**
+*.py
+*.md
+_headers

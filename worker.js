@@ -40,6 +40,23 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // Security Gate: Block public access to dotfiles, Git metadata, config files, and server scripts
+    const normalizedPath = url.pathname.toLowerCase();
+    if (
+      normalizedPath.startsWith('/.') ||
+      normalizedPath.includes('/.') ||
+      normalizedPath.startsWith('/functions') ||
+      normalizedPath.startsWith('/scratch') ||
+      normalizedPath.endsWith('.py') ||
+      normalizedPath.endsWith('.toml') ||
+      normalizedPath.endsWith('.md')
+    ) {
+      return new Response('404 Not Found', {
+        status: 404,
+        headers: { 'Content-Type': 'text/plain', 'X-Robots-Tag': 'noindex, nofollow' }
+      });
+    }
+
     // 1. Serverless API Endpoint: /api/content
     if (url.pathname === '/api/content') {
       // CORS Pre-flight
