@@ -792,36 +792,6 @@ body {
   margin-bottom: 20px;
 }
 
-/* Exact 'THANK YOU TO ALL !' banner from user uploaded 2nd image */
-.hero-banner-wrap {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  max-width: 500px;
-  margin-top: -92px;
-  margin-bottom: 6px;
-  position: relative;
-  z-index: 6;
-}
-
-.hero-banner-wrap picture {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-}
-
-.thank-you-banner-img {
-  width: 100%;
-  max-width: 480px;
-  height: auto;
-  object-fit: contain;
-  display: block;
-  margin: 0 auto;
-  filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 14px rgba(245, 158, 11, 0.4));
-}
-
 /* Hero CTA Button Pair - Positioned safely above dragon scroll and welcome scroll layers */
 .hero-cta-group {
   position: relative;
@@ -3672,28 +3642,6 @@ body {
     filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.75)) drop-shadow(0 0 5px rgba(220, 38, 38, 0.35));
   }
 
-  .hero-banner-wrap {
-    margin-top: -58px;
-    margin-bottom: 6px;
-    margin-left: auto;
-    margin-right: auto;
-    width: 100%;
-  }
-
-  .hero-banner-wrap picture {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-  }
-
-  .thank-you-banner-img {
-    max-width: 300px;
-    width: 90%;
-    margin: 0 auto;
-    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 5px rgba(245, 158, 11, 0.3));
-  }
-
   .hero-cta-group {
     display: flex;
     flex-direction: column;
@@ -4084,19 +4032,6 @@ body {
   .hero-welcome-wrapper {
     max-width: 100%;
     width: 100%;
-  }
-
-  .hero-banner-wrap {
-    margin-top: -42px;
-    margin-bottom: 4px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .thank-you-banner-img {
-    max-width: 250px;
-    width: 85%;
-    margin: 0 auto;
   }
 
   .hero-cta-group {
