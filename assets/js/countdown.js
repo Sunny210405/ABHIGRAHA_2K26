@@ -2,8 +2,8 @@
  * Live Countdown Timer for Abhigraha 2K26 Opening Ceremony
  */
 (function() {
-  // Festival inauguration date: Rescheduled to January 13, 2027 10:00:00 AM IST
-  const targetDate = new Date('2027-01-13T10:00:00+05:30').getTime();
+  // Festival inauguration date: Rescheduled to January 20, 2027 10:00:00 AM IST
+  const targetDate = new Date('2027-01-20T10:00:00+05:30').getTime();
 
   const daysEl = document.getElementById('cd-days');
   const hoursEl = document.getElementById('cd-hours');
